@@ -1,0 +1,12 @@
+# Demo config: AprilTag -> TCP target -> MoveIt planning
+tag_frame: "tag_0"         # TF frame published by apriltag_ros (e.g. tag_0 or tag36h11:0)
+base_frame: "base_link"    # robot base
+tcp_frame: "tool0"         # end-effector frame used by MoveIt
+# Approach: place TCP at tag frame, offset along tag +Z by approach_m, then rotate so TCP -Z aligns with tag +Z
+approach_m: 0.10           # approach distance [m] along tag +Z
+retreat_m:  0.10           # retreat distance after reaching target
+yaw_deg:    0.0            # extra yaw about tag +Z (deg)
+pitch_deg:  180.0          # extra pitch (deg) to flip tool so TCP -Z aligns with tag +Z
+roll_deg:   0.0            # extra roll (deg)
+velocity_scaling: 0.3
+accel_scaling:    0.3

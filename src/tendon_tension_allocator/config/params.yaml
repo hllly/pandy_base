@@ -1,0 +1,13 @@
+tendon_tension_allocator:
+  ros__parameters:
+    dt: 0.01
+    m: 12      # e.g., for N=6 segments, y_des is [ky,kz]*6 = 12
+    n: 8       # tendons number
+    reg: 1.0e-3
+    step: 0.2
+    iters: 60
+    # default bounds (N)
+    tmin: [5.0]
+    tmax: [60.0]
+    # mapping A (m x n) row-major; default identity-like if omitted
+    A: []

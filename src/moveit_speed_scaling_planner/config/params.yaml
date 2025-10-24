@@ -1,0 +1,16 @@
+moveit_speed_scaling_planner:
+  ros__parameters:
+    group_name: "manipulator"
+    ee_link: ""
+    base_frame: "world"
+
+    # baseline time parameterization limits for plan (TOTG)
+    plan_velocity_scale: 0.8
+    plan_accel_scale: 0.6
+
+    # online speed scaling
+    online_vmin: 0.15   # minimal fraction of speed when close to obstacles (0~1)
+    d_slow: 0.20        # start slowing when min distance < 20 cm
+    d_stop: 0.05        # stop (hold) when < 5 cm
+    stream_dt: 0.02     # streaming update period (s)
+    window_points: 50   # points per window

@@ -1,0 +1,16 @@
+backstepping_controller:
+  ros__parameters:
+    dt: 0.005
+    base_link: "base_link"
+    tip_link: "tool0"
+    state_topic: "/joint_states"
+    torque_topic: "/backstepping_controller/torque_cmd"
+    # gains (scalar or per-joint)
+    kp: [80.0]
+    kd: [16.0]
+    ki: [0.0]
+    viscous: [0.0]
+    torque_limit: [50.0]
+    use_integral: false
+    integrator_limit: 5.0
+    # Additional controller-specific params are declared in node

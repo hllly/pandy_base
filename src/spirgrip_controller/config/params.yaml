@@ -1,0 +1,26 @@
+spirgrip_controller:
+  ros__parameters:
+    # geometry
+    num_tendons: 3
+    radius: 0.010     # [m]
+    length: 0.150     # [m]
+    tendon_angles_deg: []  # [] => auto evenly spaced
+
+    # stiffness
+    Bx: 0.5           # [Nm^2]
+    By: 0.5
+    Bz: 0.02
+
+    # tensions
+    T_min: 1.0        # [N] (pretension / never go slack)
+    T_max: 30.0       # [N]
+
+    # control & observer
+    dt: 0.02
+    mpc_horizon: 5
+    mpc_iters: 5
+    w_tip_pos: 10.0
+    w_tip_rot: 3.0
+    w_kappa: 0.1
+    w_tension: 0.001
+    obs_gain: 0.4
